@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
+jupyterlab
+xgboost
+tqdm
+gymnasium>=1.0.0
+stable-baselines3>=2.0.0
+torch>=2.0.0
